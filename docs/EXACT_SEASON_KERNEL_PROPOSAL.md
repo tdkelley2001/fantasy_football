@@ -29,18 +29,18 @@ acceptance remains independent.
 
 ## Coordination and retained evidence
 
-R1?R3 are merged with independent review for offline settlement classification,
+R1-R3 are merged with independent review for offline settlement classification,
 durable publication, supervised recovery and opt-in startup monitoring. Their
 authentic saved Week 14 observations establish settlement evidence. Positive
 publication and interruption recovery fixtures are synthetic.
-[R1?R3 readiness](AUTOMATED_REFRESH_READINESS.md#r1-offline-implementation-and-evidence)
+[R1-R3 readiness](AUTOMATED_REFRESH_READINESS.md#r1-offline-implementation-and-evidence)
 
-R4A?R4C are merged for read-only source and NFL state comparison. Synthetic
+R4A-R4C are merged for read-only source and NFL state comparison. Synthetic
 pairs exercise positive detection. Authentic observations lack a verified
 positive publication pair and authoritative transaction attribution.
 [R4 readiness](AUTOMATED_REFRESH_READINESS.md#r4a-verified-source-change-comparison)
 
-R5A?R5C are merged for read-only transaction compatibility and freshness.
+R5A-R5C are merged for read-only transaction compatibility and freshness.
 Earlier retained evidence keeps its original source, coverage and precision.
 Cross-snapshot reuse remains unauthorized. Package 2D retains the missing manual
 trade achieved-precision disposition and WR-025 obligations.

@@ -80,7 +80,7 @@ The current precision route evaluates approved checkpoints and can stop on the e
 
 FantasyOS should maintain useful analytical results throughout the week. Scheduled checks remain valuable for reconciliation and missed events. Package 1 owns source polling, success and failure reporting, validation, immutable snapshot publication and unattended ingestion-to-delivery acceptance. Package 2 owns how the computation service decides what can reuse an exact result, what needs new work and how to schedule it within approved resources. Package 1 operational acceptance remains open. Package 3 remains paused.
 
-The merged R1?R6A scope covers offline settlement, supervised publication and
+The merged R1-R6A scope covers offline settlement, supervised publication and
 recovery, verified-pair comparison, read-only transaction freshness, and an
 advisory shared-baseline decision. Authentic saved observations establish
 source facts. Positive publication-pair and admission verification remains
@@ -163,7 +163,7 @@ Only the diagnostic per-run worker budget varied, with the existing dispatch
 rule setting the matching in-flight limit. Production defaults and caches
 were preserved. Both independent stores used the frozen Week 13 canonical
 source and request, built-in Normal model, seed 20261030, absolute indices
-0?999, ten paths per task and one final precision look. The diagnostic ran
+0-999, ten paths per task and one final precision look. The diagnostic ran
 exactly two submissions with no retries.
 
 | Measurement | One spawned worker | Two spawned workers |
@@ -184,8 +184,8 @@ exactly two submissions with no retries.
 | Peak parent RSS, independent maximum | 572.9 MiB | 571.2 MiB |
 | Per-worker peak RSS / private bytes | 163.7 / 156.1 MiB | 163.3 / 156.0 and 163.4 / 155.8 MiB |
 
-Two workers delivered 1.97? engine speedup, 1.93? submit-to-retained
-speedup and approximately 2.00? steady throughput, or about 99%, 97% and
+Two workers delivered 1.97x engine speedup, 1.93x submit-to-retained
+speedup and approximately 2.00x steady throughput, or about 99%, 97% and
 100% of ideal doubling, respectively. Path-scoped CPU/wall ratios were
 approximately 97% and 98%. These ratios exclude idle and non-path work
 and are not host-wide CPU utilization. The sampled tree peak increased by
